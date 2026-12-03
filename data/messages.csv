@@ -1,0 +1,41 @@
+text,label
+charged twice,billing
+incorrect invoice,billing
+payment failed,billing
+unexpected fee,billing
+update payment card,billing
+billing statement,billing
+duplicate payment,billing
+wrong charge,billing
+parcel is late,delivery
+track my package,delivery
+shipping address,delivery
+delivery missing,delivery
+courier delay,delivery
+order not arrived,delivery
+shipment tracking,delivery
+package lost,delivery
+cannot log in,technical
+password reset failed,technical
+app crashes,technical
+website error,technical
+account locked,technical
+screen freezes,technical
+login problem,technical
+software bug,technical
+return my purchase,refund
+request refund,refund
+money back,refund
+cancel and refund,refund
+return damaged item,refund
+refund status,refund
+exchange product,refund
+return policy,refund
+opening hours,general
+what services available,general
+contact your team,general
+product information,general
+store location,general
+business hours,general
+service availability,general
+general enquiry,general
